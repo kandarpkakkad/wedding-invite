@@ -544,10 +544,10 @@
 
   const WORDS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten',
     'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty'];
-  /* invite_line can say {you}: "you", "both of you", "all four of you", "you with full family" (max_guests ALL) */
+  /* invite_line can say {you}: "you", "both of you", "all four of you", "you with family" (max_guests ALL) */
   function fillInvite(template, n) {
     if (!template) return '';
-    const you = n === 'all' ? 'you with full family'
+    const you = n === 'all' ? 'you with family'
       : !n || n === 1 ? 'you'
         : n === 2 ? 'both of you'
           : `all ${WORDS[n] || n} of you`;
